@@ -85,6 +85,7 @@ ph_v83_repo/
 ├── proofs/
 │   ├── scripts/
 │   │   ├── cascade_anchor.py         ← SC input declaration
+│   │   ├── x17_vertex.py             ← X17 vertex selection rules (P25)
 │   │   └── ...
 │   ├── tests/
 │   │   └── ...
@@ -138,6 +139,7 @@ number changed. Full record in `docs/CHANGES_v86.md`. Summary:
 - **Consistency:** CEC vacuum energy vs ρ_Λ registered (PC3); ANITA
   reaction removed pending a charge-conserving derivation; Table 12 rebuilt.
 - **Dark matter in halos:** new §14.5 (cold, collisionless); RGD falsified.
+- **X17 vertex (P25, partial):** electron decouples from the X17 at the level of internal rearrangement; ε_n ≫ ε_p (protophobic); invisible ν_μ ν̄_τ channel; F15 conditional on the sea-pair e⁺e⁻ channel. `proofs/scripts/x17_vertex.py`.
 - **Falsifiable predictions:** counted as 18.
 
 ## Earlier versions
@@ -177,6 +179,7 @@ python -m proofs.P_dark_matter
 |---|---|---|---|
 | P2/P12 | Derive Λ_meta from Φ(Λ)=Λ without an external G_N input | [T2] | SC inputs 2→1 |
 | P26-C | Closed-form candidate for Δm²₂₁ (registered, not promoted) | [T4] | SC inputs 1→0 |
+| P25-sea | X17 → e⁺e⁻ through sea-pair fluctuations (electron decouples at internal level) | open | F15 |
 | P-Ng | Derive SU(3) colour from the condensate | open | N_g = 8, N_e = 10, F9 |
 | P14-ξ* | Independent derivation of the supercooling parameter ξ* | [T3] | η_B and Ω_DM/Ω_b become predictions |
 | P-ε_conf | Re-derive the ε_conf = 4/9 count | open | η_B chain |
