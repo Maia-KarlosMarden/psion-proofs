@@ -184,7 +184,8 @@ python -m proofs.P_dark_matter
 | P14-ξ* | Independent derivation of the supercooling parameter ξ* | [T3] | η_B and Ω_DM/Ω_b become predictions |
 | P-ε_conf | Re-derive the ε_conf = 4/9 count | open | η_B chain |
 | PC3 | CEC vacuum energy vs ρ_Λ | open | Prop. J.3, [G2] |
-| T-BBN | μ_ν/T = 0.123 vs BBN bounds; write out the δL → μ_ν/T map | tension | F12 |
+| T-BBN | μ_ν/T = 0.123 vs BBN (1.1σ / 2.3σ / 10.6σ vs Ghedini+ 2026); no flavour split relieves it | tension | F12 |
+| P-δL | Map δL = 0.370 → ξ (standard relation gives 0.48, excluded) | open | F12 |
 | P8b (Passo A.3) | Formal integration of Σ₂ = b_e×15/8 | [T2] | lepton-mass errors 5–9% → <1% (no F-prediction depends on this) |
 | P1 | b_e = 325/1152 from 2PI kernel | [T2] | mass ratios Class B |
 | P-4π/3 | Prefactor 4π/3 in Ω_DM/Ω_b | [T2+] | Ω_DM → T1 |
