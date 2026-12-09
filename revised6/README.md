@@ -3,11 +3,11 @@
 `paper/PH_Foundations_revised6.tex` / `.pdf` is an audited revision of PH Foundations v8.6.
 Every change is recorded in Appendix L (L.5–L.20) of the paper; `scripts/` holds one script per
 result. `scripts/verify_revised5.py` recomputes all numbers of this revision from scratch
-(64 checks: matter cascade, charges, antimatter and ψ⁶, dark sector, former census).
+(68 checks: matter cascade, charges, antimatter and ψ⁶, dark sector, former census).
 
 ```
 cd revised6/scripts
-python3 verify_revised5.py          # expect: 64/64 checks passed
+python3 verify_revised5.py          # expect: 68/68 checks passed
 for f in *.py; do python3 "$f" > /dev/null || echo "FAIL $f"; done
 ```
 Requirements: Python 3, numpy, scipy. `dm_census_repo.py` is the repository's

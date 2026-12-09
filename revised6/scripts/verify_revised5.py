@@ -149,6 +149,12 @@ def census(QQ, Nmax):
     return out
 cen = census(Qold, 21)
 chk("former census N=9", cen.get(9, 0), 22, 0); chk("former census N=12", cen.get(12, 0), 5, 0)
+# ---------- propagated values (Table 4/7, F15; K fixed by m_e) ----------
+_bef = float(be)
+mX17 = chk("m_X17 = m_e exp(1/be) [GeV]", me * math.exp(1 / _bef), 17.69e-3, 3e-4)
+chk("X17 error vs Atomki 17.01 MeV (%)", (mX17 / 17.01e-3 - 1) * 100, 4.0, 2e-2)
+chk("m(8) = m_e exp(2/be) [GeV]", me * math.exp(2 / _bef), 0.613, 2e-3)
+chk("rho_Lambda predicted [GeV^4]", 2.515e-47 * 1.140311647843e-123 / inv_obs, 2.533e-47, 3e-4)
 # ---------------- report ----------------
 bad = [r for r in R if not r[3]]
 for lab, v, c, ok in R:
