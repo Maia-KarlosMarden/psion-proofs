@@ -155,6 +155,13 @@ mX17 = chk("m_X17 = m_e exp(1/be) [GeV]", me * math.exp(1 / _bef), 17.69e-3, 3e-
 chk("X17 error vs Atomki 17.01 MeV (%)", (mX17 / 17.01e-3 - 1) * 100, 4.0, 2e-2)
 chk("m(8) = m_e exp(2/be) [GeV]", me * math.exp(2 / _bef), 0.613, 2e-3)
 chk("rho_Lambda predicted [GeV^4]", 2.515e-47 * 1.140311647843e-123 / inv_obs, 2.533e-47, 3e-4)
+_mDM = 2 * 1.2662e12 / 35
+chk("m_DM = 2 Lambda/35 [GeV]", _mDM, 7.235e10, 2e-4)
+_dir = (4 * math.pi / 3) * (_mDM / mp) * math.exp(-2 / 35 * 434.09)
+chk("Omega_DM/Omega_b direct", _dir, 5.45, 2e-3)
+_inf = (1 - 2.5335e-47 / 3.673e-47 - 0.0484) / 0.0484
+chk("Omega_DM/Omega_b inference", _inf, 5.41, 2e-3)
+chk("mutual agreement (%)", abs(_dir - _inf) / _dir * 100, 0.8, 0.1)
 # ---------------- report ----------------
 bad = [r for r in R if not r[3]]
 for lab, v, c, ok in R:
