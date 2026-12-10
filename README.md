@@ -4,7 +4,9 @@
 
 Karlos Marden Maia
 
-> **revised10 (December 2026):** latest revision; co-genesis of the six-psion singlet and the search for the electron: leptons outside eq. (1), 7 of 18 predictions active (Appendix L.24); see [`revised10/`](revised10/README.md).
+> **revised11 (December 2026):** latest revision; hypothesis H-paraspin: composite leptons from a hidden chiral index, all 't Hooft anomalies matched by one lepton family (Appendix L.25); see [`revised11/`](revised11/README.md).
+>
+> **revised10 (December 2026):** co-genesis of the six-psion singlet and the search for the electron: leptons outside eq. (1), 7 of 18 predictions active (Appendix L.24); see [`revised10/`](revised10/README.md).
 >
 > **revised9 (December 2026):** meta-spin structure of the three- and six-psion spectra, open problems P-e, P-frac, P-S (Appendix L.23); see [`revised9/`](revised9/README.md).
 >
