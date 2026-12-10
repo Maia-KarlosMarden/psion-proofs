@@ -4,7 +4,9 @@
 
 Karlos Marden Maia
 
-> **revised8 (December 2026):** latest revision; P1 (b_e from the 2PI kernel) closed negative, b_e empirical, F1 suspended (Appendix L.22); see [`revised8/`](revised8/README.md).
+> **revised9 (December 2026):** latest revision; meta-spin structure of the three- and six-psion spectra, open problems P-e, P-frac, P-S (Appendix L.23); see [`revised9/`](revised9/README.md).
+>
+> **revised8 (December 2026):** P1 (b_e from the 2PI kernel) closed negative, b_e empirical, F1 suspended (Appendix L.22); see [`revised8/`](revised8/README.md).
 >
 > **revised7 (December 2026):** adding the finite-temperature Newton constant G_N(T) (Appendix L.21); see [`revised7/`](revised7/README.md).
 >
