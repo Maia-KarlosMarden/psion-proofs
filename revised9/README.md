@@ -20,7 +20,7 @@ Requirements: Python 3, numpy, scipy.
 | Three psions | 220 Pauli-allowed s-wave states, 26 multiplets; only meta-singlets have integer charge throughout; the six singlets reproduce the nucleon–Δ pattern | L.23 |
 | Electron | the Q = −1 all-left meta-singlet has Dirac spin 3/2; Theorem 6.2 counts labels only; new open problem P-e | §6, L.23 |
 | Dark baryons | D_e = (2,2,2) Pauli-forbidden in the s-wave; D_p sits in the stretched T = 3 multiplet with fractional partners | §14.1, L.23 |
-| Fractional charge | new open problem P-frac: meta-spin confinement, or T_RH ≲ M₀/75 if psions are free | L.23 |
+| Fractional charge | new open problem P-frac: needs a confining SU(3) on k mod 3 (SO(3) meta-spin confinement admits fractional two-psion singlets), or T_RH ≲ M₀/75 if psions are free | L.23 |
 | Six psions | 924 states; neutral scalar meta-singlet (4,2), J = Σ = 2, bound by 2κ′ below two LLR singlets if the L–R term is attractive; new hypothesis P-S | L.23 |
 
 New scripts: `meta_spin_spectrum.py`, `six_psion_spectrum.py`. All other content is as in
