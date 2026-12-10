@@ -4,6 +4,8 @@
 
 Karlos Marden Maia
 
+> **revised7 (December 2026):** latest revision, adding the finite-temperature Newton constant G_N(T) (Appendix L.21); see [`revised7/`](revised7/README.md).
+>
 > **revised6 (December 2026):** an audited revision of v8.6 with its verification scripts is in [`revised6/`](revised6/README.md). It changes several results listed below (charge table, K(ξ), dark-matter census, ε_ψ, N_eff, F7/F10/F12); see that folder before citing numbers from this page.
 
 ---
