@@ -1,5 +1,8 @@
 # Psion Hypothesis — v8.6
 
+> **Status: programme closed on 11 December 2026.** The predictions in this repository are withdrawn. See [ABORTED.md](ABORTED.md) and https://github.com/Maia-KarlosMarden/psion-redacted.
+
+
 **A Framework for the Origin of Matter, Antimatter, Dark Matter, and Gravity**
 
 Karlos Marden Maia
