@@ -1,10 +1,23 @@
 # Psion Hypothesis — v8.6
 
+> **Status: programme closed on 11 December 2026.** The predictions in this repository are withdrawn. See [ABORTED.md](ABORTED.md) and https://github.com/Maia-KarlosMarden/psion-redacted.
+
+
 **A Framework for the Origin of Matter, Antimatter, Dark Matter, and Gravity**
 
 Karlos Marden Maia
 
-> **revised8 (December 2026):** latest revision; P1 (b_e from the 2PI kernel) closed negative, b_e empirical, F1 suspended (Appendix L.22); see [`revised8/`](revised8/README.md).
+> **revised13 (December 2026):** latest revision; H-paraspin re-postulated (paraspin on both sectors, ordinary colour on L): one complete Standard-Model family matches all twenty 't Hooft anomalies, gaugeable with psions alone (Appendix L.27); see [`revised13/`](revised13/README.md).
+>
+> **revised12 (December 2026):** H-paraspin repairs the leptons but destroys the baryon sector and gives no quark family (Appendix L.26); see [`revised12/`](revised12/README.md).
+>
+> **revised11 (December 2026):** hypothesis H-paraspin: composite leptons from a hidden chiral index, all 't Hooft anomalies matched by one lepton family (Appendix L.25); see [`revised11/`](revised11/README.md).
+>
+> **revised10 (December 2026):** co-genesis of the six-psion singlet and the search for the electron: leptons outside eq. (1), 7 of 18 predictions active (Appendix L.24); see [`revised10/`](revised10/README.md).
+>
+> **revised9 (December 2026):** meta-spin structure of the three- and six-psion spectra, open problems P-e, P-frac, P-S (Appendix L.23); see [`revised9/`](revised9/README.md).
+>
+> **revised8 (December 2026):** P1 (b_e from the 2PI kernel) closed negative, b_e empirical, F1 suspended (Appendix L.22); see [`revised8/`](revised8/README.md).
 >
 > **revised7 (December 2026):** adding the finite-temperature Newton constant G_N(T) (Appendix L.21); see [`revised7/`](revised7/README.md).
 >
